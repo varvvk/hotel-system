@@ -32,3 +32,5 @@ bin/
 target/
 .idea/
 *.iml
+
+config/local-secrets.properties

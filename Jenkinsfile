@@ -41,5 +41,13 @@ pipeline {
                 '''
             }
         }
+        stage('Verify Config') {
+            steps {
+                withCredentials([string(credentialsId: 'hotel-admin-secret', variable: 'HOTEL_ADMIN_SECRET')])
+                {
+                    bat "mvn exec:java -Dexec.mainClass=ConfigDemoApp -Dapp.config=config/${params.APP_ENV}.properties"
+                }
+            }
+        }
     }
 }
