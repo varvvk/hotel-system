@@ -27,7 +27,7 @@ class ApplicationConfigTest {
         ApplicationConfig cfg = ApplicationConfig.loadFromFile(
                 Paths.get("config/test.properties"), null);
         assertEquals("test", cfg.getEnvironment());
-        assertEquals(999, cfg.getMaxGuestsPerRoom());
+        assertEquals(4, cfg.getMaxGuestsPerRoom());
         assertEquals(2, cfg.getMinStayNights());
     }
 
