@@ -1,6 +1,9 @@
 pipeline {
     agent any // Указание Jenkins выполнить Pipeline на любом доступном агенте
 
+    parameters {
+        choice(name: 'APP_ENV', choices: ['dev', 'test'], description: 'Select application environment')
+    }
     stages {
         // Этап 1: Компиляция кода
         stage('Build') {
