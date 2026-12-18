@@ -43,6 +43,16 @@
             <artifactId>logback-classic</artifactId>
             <version>1.5.3</version>
         </dependency>
+        <dependency>
+            <groupId>io.micrometer</groupId>
+            <artifactId>micrometer-core</artifactId>
+            <version>1.12.5</version>
+        </dependency>
+        <dependency>
+            <groupId>io.micrometer</groupId>
+            <artifactId>micrometer-registry-prometheus</artifactId>
+            <version>1.12.5</version>
+        </dependency>
     </dependencies>
 
     <!-- Плагины сборки (нужны для корректного запуска тестов) -->
