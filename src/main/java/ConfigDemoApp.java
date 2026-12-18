@@ -11,6 +11,9 @@ public class ConfigDemoApp {
         ApplicationConfig config = ApplicationConfig.loadFromSystem();
         BookingService service = new BookingService(
                 new InMemoryBookingRepository(), new SimpleMeterRegistry(), config);
+        if (true) {
+            throw new RuntimeException("Simulated startup failure for rollback test");
+        }
 
         Guest guest = new Guest("G1", "Ivan Ivanov");
         Room room = new Room("R1", "101");
