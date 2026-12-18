@@ -57,7 +57,7 @@ public class BookingService {
             errorBookingsCounter.increment();
             logger.error("Booking {} rejected: guestsCount={} exceeds maxGuestsPerRoom={}",
                     id, guestsCount, config.getMaxGuestsPerRoom());
-            throw new IllegalArgumentException("Превышена вместимость номера (макс. "
+            throw new IllegalArgumentException("The room's capacity has been exceeded (max. "
                     + config.getMaxGuestsPerRoom() + ")");
         }
         if (checkIn != null && checkOut != null) {
